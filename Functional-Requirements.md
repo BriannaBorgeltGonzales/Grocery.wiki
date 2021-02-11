@@ -1,1 +1,1 @@
-# Functional Requirements for Grocery App
+# Functional Requirements
