@@ -8,7 +8,7 @@
 | 5 | A user should be able to view what is in stock | Low | None |
 | 6 | A user should be able to search for items | High | None |
 | 7 | A user should be able to select multiple items | Medium | None |
-| 8 | A user should be able to choose a time to pickup groceries from a worker | Medium | None |
+| 8 | A user should be able to pickup groceries from a worker | Medium | None |
 | 9 | A user should be able to view grocery deals | Low | None |
 | 10 | A user should be able to report technical issues with a manager | Medium | None |
 | 11 | A user should be able to choose certain brands | Medium | None |
