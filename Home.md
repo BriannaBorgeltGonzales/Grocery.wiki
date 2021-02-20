@@ -5,3 +5,4 @@
 
 [Use-Case Diagram](https://github.com/BriannaBorgeltGonzales/Grocery/wiki/Use-Case-Diagram)
 
+[Improved Use-Case Diagram](https://github.com/BriannaBorgeltGonzales/Grocery/wiki/Improved-Use-Case-Diagram)
