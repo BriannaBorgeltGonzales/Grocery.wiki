@@ -21,3 +21,10 @@
 | 18 | A user should be able to choose a payment type | High | None |
 | 19 | A user should be able to change payment types | High | None |
 | 20 | A user should be able to track an order | Medium | None |
+| 21 | A user should be able to pay credit | Medium | None |
+| 22 | A user should be able to pay debit | Medium | None |
+| 23 | A user should be able to pay cash | Medium | None |
+| 24 | A user should be able to pay with gift cards | Medium | None |
+| 25 | A user should be able to check shopping list | Low | None |
+| 26 | A user should be able to Check off shopping list | Low | None |
+| 27 | A user should be able to verify age for alcohol | High | None |
