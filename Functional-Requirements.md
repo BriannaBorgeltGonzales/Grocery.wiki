@@ -26,5 +26,5 @@
 | 23 | A user should be able to pay cash | Medium | Extends #2 |
 | 24 | A user should be able to pay with gift cards | Medium | Extends #2 |
 | 25 | A user should be able to check shopping list | Low | Includes #1 |
-| 26 | A user should be able to Check off shopping list | Low | Includes #1 |
+| 26 | A user should be able to Check off shopping list | Low | Extends #25 |
 | 27 | A user should be able to verify age for alcohol | High | None |
