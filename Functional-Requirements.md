@@ -29,5 +29,4 @@
 | 26 | A user should be able to Check off shopping list | Low | Extends #25 |
 | 27 | A user should be able to verify age for alcohol | High | None |
 | 28 | A user should be able to register | High | None |
-| 29 | A user should be able to Login | High | None |
-| 30 | A user should be able to Logout | High | None |
+| 29 | A user should be able to Logout | High | None |
